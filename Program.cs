@@ -28,5 +28,6 @@ class Program{
         t1!.Print();
         t2.Print();
         Console.WriteLine(TypeCheck.IsType<Type1>(t1.GetType()));
+        Console.WriteLine(TypeCheck.IsType<Type2>(t1.GetType()));
     }
 }
